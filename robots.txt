@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /send.php
+
+# AI search and assistant crawlers are welcome
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /send.php
+
+Sitemap: https://propainterslosangeles.com/sitemap.xml
